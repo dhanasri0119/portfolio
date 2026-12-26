@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import AOS from 'aos';
 
-const resumeUrl = '/Dhanasri-Mylapilli-Resume.pdf';
+const resumeUrl = `${import.meta.env.BASE_URL}Dhanasri-Mylapilli-Resume.pdf`;
 const scriptURL = 'https://script.google.com/macros/s/AKfycbwftAFsD6jakbm2NH_R34R_LVpZl8MVz6O6RK9YcZlhj4QsrLk1y7S_W6pBjZKmZ4Hy/exec';
 
 const experience = [
@@ -35,7 +35,7 @@ const projects = [
     title: 'Shopping Web Application',
     category: 'development',
     type: 'Web application',
-    image: '/images/react1.jpg',
+    image: `${import.meta.env.BASE_URL}images/react1.jpg`,
     description: 'A responsive shopping experience built with React.js, reusable components, and interactive product views.',
     details: 'Designed and developed a structured shopping interface with product displays, navigation, and state-driven UI updates. Built with reusable React components to keep the experience consistent and easy to extend.',
     tags: ['React.js', 'JavaScript', 'HTML', 'CSS'],
@@ -46,7 +46,7 @@ const projects = [
     title: 'Credit Card Application System',
     category: 'development',
     type: 'Full-stack application',
-    image: '/images/bootstrap2.png',
+    image: `${import.meta.env.BASE_URL}images/bootstrap2.png`,
     description: 'An academic application for managing online credit card submissions and tracking their status.',
     details: 'Focused on applicant management, application status tracking, and responsive interfaces. The project combines a Django backend with a Bootstrap-based UI and SQLite storage.',
     tags: ['Python', 'Django', 'Bootstrap', 'SQLite'],
@@ -56,18 +56,18 @@ const projects = [
     title: 'Spotify UI / Case Study',
     category: 'design',
     type: 'Product design',
-    image: '/images/figma3.jpg',
+    image: `${import.meta.env.BASE_URL}images/figma3.jpg`,
     description: 'A music app case study exploring clear navigation, visual consistency, and user-friendly flows.',
     details: 'Explored the Spotify experience through interface design and a case study, with a focus on approachable layouts, information hierarchy, and responsive product thinking.',
     tags: ['Figma', 'UI/UX', 'Prototyping'],
-    link: '/Figma/spotify%20case%20study.pdf',
+    link: `${import.meta.env.BASE_URL}Figma/spotify%20case%20study.pdf`,
     featured: true
   },
   {
     title: 'Designer World',
     category: 'development',
     type: 'Responsive website',
-    image: '/images/html1.jpg',
+    image: `${import.meta.env.BASE_URL}images/html1.jpg`,
     description: 'A responsive website project built with HTML and CSS.',
     details: 'A front-end practice project focused on a clean page structure and responsive styling.',
     tags: ['HTML', 'CSS'],
@@ -77,7 +77,7 @@ const projects = [
     title: 'Rapido App Prototype',
     category: 'design',
     type: 'Mobile prototype',
-    image: '/images/figma2.jpg',
+    image: `${import.meta.env.BASE_URL}images/figma2.jpg`,
     description: 'A mobile experience prototype designed around a simple booking flow.',
     details: 'A Figma prototype exploring a mobile ride-booking experience, with clear steps and intuitive screen-to-screen navigation.',
     tags: ['Figma', 'Mobile UI', 'Prototyping'],
@@ -87,11 +87,11 @@ const projects = [
     title: 'Travel Flyer',
     category: 'design',
     type: 'Visual design',
-    image: '/images/photoshop.jpg',
+    image: `${import.meta.env.BASE_URL}images/photoshop.jpg`,
     description: 'A promotional travel flyer designed with Adobe Photoshop.',
     details: 'A visual design exercise focused on balancing a strong travel image, typography, and clear promotional content.',
     tags: ['Photoshop', 'Visual design'],
-    link: '/photoshop/flyer%20travel.png'
+    link: `${import.meta.env.BASE_URL}photoshop/flyer%20travel.png`
   }
 ];
 
@@ -224,7 +224,7 @@ function App() {
           <div className="hero-visual" data-aos="fade-left" data-aos-delay="150">
             <div className="hero-grid" />
             <div className="portrait-frame">
-              <img src="/images/dhanasri.jpeg" alt="Dhana Mylapilli" />
+              <img src={`${import.meta.env.BASE_URL}images/dhanasri.jpeg`} alt="Dhana Mylapilli" />
               <div className="portrait-caption"><span>BUILDING FOR PEOPLE</span><i className="fa-solid fa-arrow-down" /></div>
             </div>
             <div className="floating-card floating-card-top"><span className="floating-icon"><i className="fa-brands fa-react" /></span><span>React<br /><small>Web + Mobile</small></span></div>
