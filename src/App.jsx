@@ -7,7 +7,7 @@ const scriptURL = 'https://script.google.com/macros/s/AKfycbwftAFsD6jakbm2NH_R34
 const experience = [
   {
     role: 'Front-End Developer',
-    company: 'Mylas Technologies',
+    company: 'Mylas Information Technologies',
     period: 'Oct 2026 — Present',
     current: true,
     description: 'Building and maintaining mobile experiences with React Native while contributing to web application development with React.js.',
@@ -19,7 +19,7 @@ const experience = [
   },
   {
     role: 'Junior Trainee',
-    company: 'Mylas Technologies',
+    company: 'Mylas Information Technologies',
     period: 'Sep 2025 — Sep 2026',
     description: 'Developed responsive web and mobile applications as part of a collaborative product team.',
     highlights: [
@@ -32,24 +32,39 @@ const experience = [
 
 const projects = [
   {
-    title: 'Shopping Web Application',
+    title: 'E-Commerce Store',
     category: 'development',
     type: 'Web application',
     image: `${import.meta.env.BASE_URL}images/react1.jpg`,
-    description: 'A responsive shopping experience built with React.js, reusable components, and interactive product views.',
-    details: 'Designed and developed a structured shopping interface with product displays, navigation, and state-driven UI updates. Built with reusable React components to keep the experience consistent and easy to extend.',
+    description: 'A responsive shopping interface with product displays, navigation, and interactive product views.',
+    details: 'Built a structured shopping experience with reusable React components and state-driven interface updates. The project focuses on clear product presentation and consistent navigation across screen sizes.',
     tags: ['React.js', 'JavaScript', 'HTML', 'CSS'],
     link: 'https://dhanasri0119.github.io/e-commerce-store/',
+    repository: 'https://github.com/dhanasri0119/e-commerce-store',
     featured: true
   },
   {
-    title: 'Credit Card Application System',
+    title: 'Kanban Dashboard',
     category: 'development',
-    type: 'Full-stack application',
-    image: `${import.meta.env.BASE_URL}images/bootstrap2.png`,
-    description: 'An academic application for managing online credit card submissions and tracking their status.',
-    details: 'Focused on applicant management, application status tracking, and responsive interfaces. The project combines a Django backend with a Bootstrap-based UI and SQLite storage.',
-    tags: ['Python', 'Django', 'Bootstrap', 'SQLite'],
+    type: 'Web application',
+    image: `${import.meta.env.BASE_URL}images/js1.jpg`,
+    description: 'A task-management dashboard with organized workflow views and interactive UI controls.',
+    details: 'Developed a responsive Kanban-style interface for organizing and moving work across task states. The project emphasizes component structure, visual hierarchy, and practical dashboard interactions.',
+    tags: ['JavaScript', 'React.js', 'CSS'],
+    link: 'https://dhanasri0119.github.io/kanban-dashboard/',
+    repository: 'https://github.com/dhanasri0119/kanban-dashboard',
+    featured: true
+  },
+  {
+    title: 'Password Generator',
+    category: 'development',
+    type: 'Web utility',
+    image: `${import.meta.env.BASE_URL}images/js3.png`,
+    description: 'A browser tool for generating passwords with configurable options.',
+    details: 'Created an interactive password generator using JavaScript and a clear, responsive interface. The tool helps users create passwords quickly while keeping the controls straightforward.',
+    tags: ['JavaScript', 'HTML', 'CSS'],
+    link: 'https://dhanasri0119.github.io/password/',
+    repository: 'https://github.com/dhanasri0119/password',
     featured: true
   },
   {
@@ -68,10 +83,11 @@ const projects = [
     category: 'development',
     type: 'Responsive website',
     image: `${import.meta.env.BASE_URL}images/html1.jpg`,
-    description: 'A responsive website project built with HTML and CSS.',
-    details: 'A front-end practice project focused on a clean page structure and responsive styling.',
+    description: 'A responsive website built with structured HTML and CSS.',
+    details: 'A front-end practice project focused on clean page structure, responsive layout, and consistent visual styling across desktop and mobile screens.',
     tags: ['HTML', 'CSS'],
-    link: 'https://dhanasri0119.github.io/designer/'
+    link: 'https://dhanasri0119.github.io/designer/',
+    repository: 'https://github.com/dhanasri0119/designer'
   },
   {
     title: 'Rapido App Prototype',
@@ -84,22 +100,35 @@ const projects = [
     link: 'https://www.figma.com/proto/xSIrhNURgi1xgCyyj20MX2/Rapido?node-id=2-2&starting-point-node-id=2%3A2&t=mwpgoao8m41nSE1O-1'
   },
   {
-    title: 'Travel Flyer',
-    category: 'design',
-    type: 'Visual design',
-    image: `${import.meta.env.BASE_URL}images/photoshop.jpg`,
-    description: 'A promotional travel flyer designed with Adobe Photoshop.',
-    details: 'A visual design exercise focused on balancing a strong travel image, typography, and clear promotional content.',
-    tags: ['Photoshop', 'Visual design'],
-    link: `${import.meta.env.BASE_URL}photoshop/flyer%20travel.png`
+    title: 'BMI Calculator',
+    category: 'development',
+    type: 'Web utility',
+    image: `${import.meta.env.BASE_URL}images/css2.jpeg`,
+    description: 'A simple browser calculator for entering measurements and viewing BMI results.',
+    details: 'Built an accessible calculation interface with input handling and clear result feedback. The project emphasizes straightforward validation and responsive presentation.',
+    tags: ['JavaScript', 'HTML', 'CSS'],
+    link: 'https://dhanasri0119.github.io/bmi-calculator/',
+    repository: 'https://github.com/dhanasri0119/bmi-calculator'
+  },
+  {
+    title: 'YouTube Clone',
+    category: 'development',
+    type: 'Frontend project',
+    image: `${import.meta.env.BASE_URL}images/bootstrap.jpg`,
+    description: 'A video-browsing interface inspired by common YouTube layout patterns.',
+    details: 'Developed a frontend clone focused on repeated content cards, navigation structure, and a responsive media-grid layout.',
+    tags: ['JavaScript', 'HTML', 'CSS'],
+    repository: 'https://github.com/dhanasri0119/youtube-clone'
   }
 ];
 
 const skillGroups = [
-  { title: 'Web development', icon: 'fa-code', skills: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap'] },
-  { title: 'Mobile development', icon: 'fa-mobile-screen-button', skills: ['React Native CLI', 'React Navigation', 'Responsive UI'] },
-  { title: 'Data & state', icon: 'fa-arrows-rotate', skills: ['REST APIs', 'Fetch API', 'Redux Toolkit', 'RTK Query', 'Dynamic data'] },
-  { title: 'Tools & quality', icon: 'fa-screwdriver-wrench', skills: ['Git', 'GitHub', 'VS Code', 'Swagger', 'Debugging', 'Performance'] }
+  { title: 'Frontend Development', icon: 'fa-code', skills: ['HTML', 'CSS', 'JavaScript', 'React.js', 'Bootstrap', 'Responsive Design'] },
+  { title: 'Mobile Development', icon: 'fa-mobile-screen-button', skills: ['React Native', 'React Navigation', 'Responsive UI'] },
+  { title: 'State & APIs', icon: 'fa-arrows-rotate', skills: ['Redux Toolkit', 'RTK Query', 'REST APIs', 'Fetch API', 'Swagger UI'] },
+  { title: 'Backend & Data', icon: 'fa-server', skills: ['Node.js', 'Express.js', 'CockroachDB', 'SQLite'] },
+  { title: 'Tools & Quality', icon: 'fa-screwdriver-wrench', skills: ['Git', 'GitHub', 'VS Code', 'Debugging', 'Performance'] },
+  { title: 'AI & Emerging Tools', icon: 'fa-wand-magic-sparkles', skills: ['OpenAI API', 'Google Gemini API', 'AI Agents', 'Agentic AI concepts'] }
 ];
 
 function ArrowIcon({ diagonal = false }) {
@@ -117,7 +146,7 @@ function App() {
 
   useEffect(() => {
     AOS.init({ once: true, duration: 700, offset: 60 });
-    const sectionIds = ['home', 'about', 'experience', 'work', 'skills', 'contact'];
+    const sectionIds = ['home', 'about', 'experience', 'work', 'skills', 'education', 'contact'];
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) setActiveSection(entry.target.id);
@@ -195,7 +224,7 @@ function App() {
             <i className={`fa-solid ${menuOpen ? 'fa-xmark' : 'fa-bars'}`} />
           </button>
           <nav className={`site-nav ${menuOpen ? 'is-open' : ''}`} aria-label="Main navigation">
-            {[['about', 'About'], ['experience', 'Experience'], ['work', 'Projects'], ['skills', 'Toolkit'], ['contact', 'Contact']].map(([id, label]) => (
+            {[['about', 'About'], ['experience', 'Experience'], ['work', 'Projects'], ['skills', 'Skills'], ['education', 'Education'], ['contact', 'Contact']].map(([id, label]) => (
               <a key={id} href={`#${id}`} className={activeSection === id ? 'is-active' : ''} onClick={closeMenu}>{label}</a>
             ))}
             <a className="nav-resume" href={resumeUrl} target="_blank" rel="noreferrer">Resume <ArrowIcon diagonal /></a>
@@ -210,14 +239,16 @@ function App() {
             <p className="eyebrow">HELLO, I’M</p>
             <h1>Dhana<br /><span className="hero-outline">Mylapilli.</span></h1>
             <p className="hero-role">Front-End Developer <span>/</span> React.js <span>/</span> React Native</p>
-            <p className="hero-intro">I build responsive web and mobile experiences with thoughtful interfaces, reusable components, and reliable API integrations.</p>
+            <p className="hero-intro">Building responsive web and mobile experiences with React.js and React Native, reusable components, modern UI design, and reliable API integrations.</p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#work">Explore my work <ArrowIcon /></a>
-              <a className="button button-secondary" href={resumeUrl} target="_blank" rel="noreferrer"><i className="fa-regular fa-file-lines" /> View resume</a>
+              <a className="button button-primary" href="#work">Explore projects <ArrowIcon /></a>
+              <a className="button button-secondary" href={resumeUrl} download><i className="fa-regular fa-file-lines" /> Download resume</a>
+              <a className="button button-secondary" href="#contact"><i className="fa-regular fa-envelope" /> Contact me</a>
             </div>
             <div className="hero-links">
               <a href="mailto:dhanasri0119@gmail.com"><i className="fa-regular fa-envelope" /> dhanasri0119@gmail.com</a>
               <a href="https://www.linkedin.com/in/dhanasri818" target="_blank" rel="noreferrer"><i className="fa-brands fa-linkedin-in" /> LinkedIn</a>
+              <a href="https://github.com/dhanasri0119" target="_blank" rel="noreferrer"><i className="fa-brands fa-github" /> GitHub</a>
               <span><i className="fa-solid fa-location-dot" /> Visakhapatnam, India</span>
             </div>
           </div>
@@ -239,8 +270,8 @@ function App() {
           <div className="intro-grid">
             <h2 data-aos="fade-up">Thoughtful code.<br /><span>Human-first design.</span></h2>
             <div className="intro-copy" data-aos="fade-up" data-aos-delay="100">
-              <p>I’m a front-end developer working across web and mobile, turning ideas into responsive, easy-to-use digital products. At Mylas Technologies, I build with React.js and React Native, create reusable UI, and connect experiences to real-world data through REST APIs.</p>
-              <p>I care about the details behind a great experience: clear interaction, thoughtful performance, and interfaces that work beautifully across screens.</p>
+              <p>I’m a front-end developer working across React.js and React Native, creating reusable components and responsive interfaces for web and mobile products. I also integrate REST APIs and work with dynamic application data.</p>
+              <p>My backend exposure includes Node.js, Express.js, SQLite, and CockroachDB. I’m increasingly exploring AI-assisted development, OpenAI and Google Gemini APIs, and agent-based workflows as practical tools for improving implementation and product experiences.</p>
               <a className="text-link" href="#experience">More about my journey <ArrowIcon /></a>
             </div>
           </div>
@@ -292,7 +323,7 @@ function App() {
           <div className="project-grid">
             {visibleProjects.map((project, index) => (
               <button className={`project-card ${project.featured ? 'project-featured' : ''}`} type="button" key={project.title} onClick={() => setSelectedProject(project)} data-aos="fade-up" data-aos-delay={(index % 2) * 100} aria-label={`View details for ${project.title}`}>
-                <span className="project-image-wrap"><img src={project.image} alt="" loading="lazy" /><span className="project-open"><ArrowIcon diagonal /></span></span>
+                <span className="project-image-wrap"><img src={project.image} alt={`${project.title} project preview`} loading="lazy" /><span className="project-open"><ArrowIcon diagonal /></span></span>
                 <span className="project-meta"><span>{project.type}</span><span>{project.category === 'design' ? 'DESIGN' : 'DEVELOPMENT'}</span></span>
                 <span className="project-title">{project.title}</span>
                 <span className="project-description">{project.description}</span>
@@ -324,8 +355,8 @@ function App() {
           <div className="education-grid" data-aos="fade-up">
             <h2>Grounded in<br /><span>curiosity.</span></h2>
             <div className="education-list">
-              <article><span>2022 — 2024</span><div><h3>Master of Computer Applications</h3><p>Srinivasa Institute of Management Studies, Andhra University</p></div><i className="fa-solid fa-arrow-up-right-from-square" /></article>
-              <article><span>2019 — 2022</span><div><h3>Bachelor of Science</h3><p>Srinivasa Institute of Management Studies, Andhra University</p></div><i className="fa-solid fa-arrow-up-right-from-square" /></article>
+              <article><span>2022 — 2024</span><div><h3>Master of Computer Applications (MCA)</h3><p>Srinivasa Institute of Management, Visakhapatnam</p></div></article>
+              <article><span>2019 — 2022</span><div><h3>Bachelor of Science (B.Sc.)</h3><p>Pydah Degree Women’s College, Visakhapatnam</p></div></article>
             </div>
           </div>
           <div className="certification-line"><span>CERTIFICATIONS</span><p>Tech Mahindra SMART Academy <i /> NXTWAVE <i /> Simplilearn</p></div>
@@ -337,8 +368,9 @@ function App() {
             <h2 data-aos="fade-up">Have something<br />good in <span>mind?</span></h2>
             <div className="contact-details" data-aos="fade-up">
               <a href="mailto:dhanasri0119@gmail.com">dhanasri0119@gmail.com <ArrowIcon diagonal /></a>
-              <a href="tel:9000281498">+91 90002 81498 <ArrowIcon diagonal /></a>
               <a href="https://www.linkedin.com/in/dhanasri818" target="_blank" rel="noreferrer">LinkedIn profile <ArrowIcon diagonal /></a>
+              <a href="https://github.com/dhanasri0119" target="_blank" rel="noreferrer">GitHub profile <ArrowIcon diagonal /></a>
+              <a href={resumeUrl} download>Download resume <ArrowIcon diagonal /></a>
             </div>
           </div>
           <form className="contact-form" onSubmit={submitForm}>
@@ -346,6 +378,7 @@ function App() {
             <div className="form-fields">
               <label>Your name<input type="text" name="Name" placeholder="How should I address you?" required /></label>
               <label>Email address<input type="email" name="Email" placeholder="you@example.com" required /></label>
+              <label className="form-full">Subject<input type="text" name="Subject" placeholder="Project, opportunity, or collaboration" required /></label>
               <label className="form-full">What’s on your mind?<textarea name="Message" placeholder="A little about your project or idea..." rows="3" required /></label>
             </div>
             <div className="form-footer"><button className="button button-primary" type="submit" disabled={sending}>{sending ? 'Sending…' : 'Send message'} <ArrowIcon /></button>{formStatus.message && <p className={`form-status ${formStatus.type}`} role="status">{formStatus.message}</p>}</div>
@@ -356,7 +389,7 @@ function App() {
       <footer className="site-footer">
         <a className="brand" href="#home"><span className="brand-mark">D<span>.</span></span><span className="brand-name">Dhana Mylapilli<small>FRONT-END DEVELOPER</small></span></a>
         <p>Designed with intention. Built with React.</p>
-        <span>© {new Date().getFullYear()} Dhana Mylapilli</span>
+        <div className="footer-links"><a href="https://github.com/dhanasri0119" target="_blank" rel="noreferrer" aria-label="GitHub"><i className="fa-brands fa-github" /></a><a href="https://www.linkedin.com/in/dhanasri818" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i className="fa-brands fa-linkedin-in" /></a><a href="mailto:dhanasri0119@gmail.com" aria-label="Email"><i className="fa-regular fa-envelope" /></a><span>© {new Date().getFullYear()} Dhana Mylapilli</span></div>
       </footer>
 
       <a className="back-to-top" href="#home" aria-label="Back to top"><i className="fa-solid fa-arrow-up" /></a>
@@ -365,13 +398,16 @@ function App() {
         <div className="modal-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setSelectedProject(null); }}>
           <section className="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
             <button type="button" className="modal-close" aria-label="Close project details" onClick={() => setSelectedProject(null)}><i className="fa-solid fa-xmark" /></button>
-            <img className="modal-image" src={selectedProject.image} alt="" />
+            <img className="modal-image" src={selectedProject.image} alt={`${selectedProject.title} project preview`} />
             <div className="modal-content">
               <p className="modal-kicker">{selectedProject.type} <span>·</span> {selectedProject.category === 'design' ? 'UI / UX' : 'DEVELOPMENT'}</p>
               <h2 id="modal-title">{selectedProject.title}</h2>
               <p className="modal-description">{selectedProject.details}</p>
               <div className="project-tags modal-tags">{selectedProject.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
-              {selectedProject.link && <a className="button button-primary modal-link" href={selectedProject.link} target="_blank" rel="noreferrer">Open project <ArrowIcon diagonal /></a>}
+              <div className="modal-actions">
+                {selectedProject.link && <a className="button button-primary modal-link" href={selectedProject.link} target="_blank" rel="noreferrer">Live demo <ArrowIcon diagonal /></a>}
+                {selectedProject.repository && <a className="button button-secondary modal-link" href={selectedProject.repository} target="_blank" rel="noreferrer"><i className="fa-brands fa-github" /> Repository</a>}
+              </div>
             </div>
           </section>
         </div>
